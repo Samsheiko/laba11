@@ -1,0 +1,14 @@
+C:\Users\samsheiko\source\repos\laba11\bin\Debug\net8.0\laba11.exe
+C:\Users\samsheiko\source\repos\laba11\bin\Debug\net8.0\laba11.deps.json
+C:\Users\samsheiko\source\repos\laba11\bin\Debug\net8.0\laba11.runtimeconfig.json
+C:\Users\samsheiko\source\repos\laba11\bin\Debug\net8.0\laba11.dll
+C:\Users\samsheiko\source\repos\laba11\bin\Debug\net8.0\laba11.pdb
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.AssemblyInfoInputs.cache
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.AssemblyInfo.cs
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.csproj.CoreCompileInputs.cache
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.dll
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\refint\laba11.dll
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.pdb
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\laba11.genruntimeconfig.cache
+C:\Users\samsheiko\source\repos\laba11\obj\Debug\net8.0\ref\laba11.dll
